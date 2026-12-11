@@ -40,7 +40,7 @@ def rsa(waveform, tp0):
     return(skewness)
     
 # %%
-with h5py.File('/Users/marcosanchez/Library/Mobile Documents/com~apple~CloudDocs/FA24/DSC 180A/MJD_Train_0.hdf5', 'r') as f:
+with h5py.File('MJD_Train_0.hdf5', 'r') as f:
 
     raw_waveform = np.array(f['raw_waveform'])
     index = np.random.choice(raw_waveform.shape[0])
